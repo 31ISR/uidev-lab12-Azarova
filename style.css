@@ -1,0 +1,15 @@
+body {
+    font-family: 'Poppins', 'Courier New', Courier, monospace;
+    max-width: 600rem;
+    max-height: 600rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cont {
+    width: 20rem;
+    flex-direction: column;
+}
+
