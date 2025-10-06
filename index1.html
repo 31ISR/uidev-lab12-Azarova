@@ -11,24 +11,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <section>
+    <section class="body">
+    <header calss="header">
         <h1>
             Student Registration
         </h1>
         <p>Create your student account</p>
-    </section>
-    <form>
+    </header>
+    <form action="" class="contreg content">
         <label>Full Name</label>
-        <input type="text" placeholder="Enter your full name">
+        <input type="text" placeholder="Enter your full name" class="inp">
 
         <label>Email Address</label>
-        <input type="text" placeholder="Enter your email">
+        <input type="text" placeholder="Enter your email" class="inp">
 
         <label>Student ID</label>
-        <input type="text" placeholder="Enter your student ID">
+        <input type="text" placeholder="Enter your student ID" class="inp">
 
         <label>Select Program</label>
-        <select name="Choose your program">
+        <select name="Choose your program" class="inp">
             <option value="option1">Computer Science</option>
             <option value="option2">Engineering</option>
             <option value="option3">Business</option>
@@ -37,18 +38,22 @@
         </select>
 
         <label>Password</label>
-        <input type="text" placeholder="Create a password">
+        <input type="text" placeholder="Create a password" class="inp">
 
         <label>Confirm Password</label>
-        <input type="text" placeholder="Confirm your password">
+        <input type="text" placeholder="Confirm your password" class="inp">
 
-        <input type="checkbox" class="che">I agree to the Terms of Service and Privacy Policy
+        <div>
+            <input type="checkbox">
+            <label>I agree to the Terms of Service and Privacy Policy</label>
+        </div>
 
-        <button type="submit">Create Account</button>
+        <button type="submit" class="inp">Create Account</button>
     </form>
     <section>
         <label>Already have an account?</label>
         <a href="index.html">Log In</a>
+    </section>
     </section>
 </body>
 </html>

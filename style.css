@@ -6,10 +6,80 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    font-size: 1.2rem;
 }
 
-.cont {
-    width: 20rem;
+.body {
+    align-items: center;
+    border-radius: 1.2rem;
+    overflow: hidden;
+    box-shadow: 0 0.2rem 2rem rgba(0, 0, 0, 0.5);
+}
+
+.contlog {
+    width: 30rem;
+    display: flex;
     flex-direction: column;
 }
 
+.contreg {
+    width: 34rem;
+    height: 60rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.inp {
+    width: 30rem;
+    height: 5rem;
+}
+
+.or {
+    text-align: center;
+    color: #c3cfe2;
+}
+
+.labd {
+    text-align: center;
+    color: #4a5568;
+}
+
+.header {
+    background: linear-gradient(80deg, #667eea, #764ba2);
+    padding: 2rem;
+    text-align: center;
+    color: white;
+}
+
+.content {
+    padding: 2rem;
+}
+
+a {
+    text-decoration: none;
+}
+.a {
+    text-align: right;
+}
+
+label {
+    margin-bottom: 1.3rem;
+}
+
+input {
+    margin-bottom: 1rem;
+}
+
+button {
+    /* transform: translate(2rem, 10%); */
+    background: linear-gradient(80deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0;
+}
+
+footer {
+    text-align: center;
+    margin-bottom: 1rem;
+}
